@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <defs>
+    <radialGradient id="bg" cx="52%" cy="30%" r="78%">
+      <stop offset="0" stop-color="#2b3554"/>
+      <stop offset="52%" stop-color="#141a28"/>
+      <stop offset="100%" stop-color="#070a10"/>
+    </radialGradient>
+    <linearGradient id="hoodie" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#202329"/>
+      <stop offset="55%" stop-color="#111318"/>
+      <stop offset="100%" stop-color="#08090c"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0.2" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#6b5449"/>
+      <stop offset="55%" stop-color="#40312b"/>
+      <stop offset="100%" stop-color="#1d1512"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0" stop-color="#2e211a"/>
+      <stop offset="100%" stop-color="#120d0b"/>
+    </linearGradient>
+    <radialGradient id="rim" cx="78%" cy="42%" r="45%">
+      <stop offset="0" stop-color="rgba(150,190,255,0.22)"/>
+      <stop offset="100%" stop-color="rgba(150,190,255,0)"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1080" height="1080" fill="url(#bg)"/>
+  <rect width="1080" height="1080" fill="url(#rim)"/>
+
+  <!-- shoulders / hoodie -->
+  <path d="M96 1080 C128 856 286 736 540 736 C794 736 952 856 984 1080 Z" fill="url(#hoodie)"/>
+  <!-- raised hood -->
+  <path d="M336 792 C330 566 396 300 540 300 C684 300 750 566 744 792 C700 706 626 668 540 668 C454 668 380 706 336 792 Z" fill="#171a20"/>
+  <path d="M336 792 C330 566 396 300 540 300" fill="none" stroke="#2a2e38" stroke-width="7" opacity="0.8"/>
+
+  <!-- face -->
+  <ellipse cx="540" cy="478" rx="148" ry="184" fill="url(#skin)"/>
+  <!-- hair -->
+  <path d="M392 452 C392 318 452 246 548 246 C650 246 700 320 692 430 C664 352 618 318 548 318 C470 318 428 360 392 452 Z" fill="url(#hair)"/>
+  <path d="M392 452 C420 372 470 336 546 332" fill="none" stroke="#4a382c" stroke-width="6" opacity="0.5"/>
+
+  <!-- eyes -->
+  <ellipse cx="482" cy="462" rx="26" ry="13" fill="#0c0d11" opacity="0.85"/>
+  <ellipse cx="602" cy="462" rx="26" ry="13" fill="#0c0d11" opacity="0.85"/>
+
+  <!-- surgical mask -->
+  <path d="M404 508 C444 476 636 476 676 508 C672 604 618 660 540 660 C462 660 408 604 404 508 Z" fill="#0e1013"/>
+  <path d="M404 508 C444 476 636 476 676 508" fill="none" stroke="#33363e" stroke-width="7"/>
+  <path d="M430 548 C470 566 610 566 650 548" fill="none" stroke="#1c1f25" stroke-width="6"/>
+  <path d="M438 590 C480 606 600 606 642 590" fill="none" stroke="#1c1f25" stroke-width="6"/>
+  <path d="M418 500 C446 484 470 478 496 476" fill="none" stroke="#4b4f59" stroke-width="4" opacity="0.7"/>
+
+  <!-- hoodie zip + rim light -->
+  <path d="M540 736 L540 1080" stroke="#2c3038" stroke-width="10"/>
+  <path d="M744 520 C734 640 690 726 622 776" fill="none" stroke="rgba(150,190,255,0.30)" stroke-width="12"/>
+
+</svg>
