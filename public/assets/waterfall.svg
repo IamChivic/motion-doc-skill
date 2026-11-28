@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfd8d2"/>
+      <stop offset="100%" stop-color="#8d9a94"/>
+    </linearGradient>
+    <linearGradient id="cliffL" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0" stop-color="#2f3a33"/>
+      <stop offset="100%" stop-color="#4d5a4d"/>
+    </linearGradient>
+    <linearGradient id="cliffR" x1="1" y1="0" x2="0" y2="0.4">
+      <stop offset="0" stop-color="#26302b"/>
+      <stop offset="100%" stop-color="#46524a"/>
+    </linearGradient>
+    <linearGradient id="fall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#e8f2ee"/>
+      <stop offset="100%" stop-color="#c3d6cd"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="1200" fill="url(#sky)"/>
+  <path d="M0 0 L360 0 C300 180 330 360 260 520 C200 660 210 820 150 1200 L0 1200 Z" fill="url(#cliffL)"/>
+  <path d="M900 0 L540 0 C610 180 580 360 650 520 C710 660 700 820 760 1200 L900 1200 Z" fill="url(#cliffR)"/>
+
+  <!-- waterfall -->
+  <path d="M330 120 C300 320 350 420 320 560 C296 672 340 760 316 900 L560 900 C540 760 584 672 560 560 C532 420 578 320 552 120 Z" fill="url(#fall)" opacity="0.92"/>
+  <path d="M390 140 C372 340 410 430 386 560" fill="none" stroke="#ffffff" stroke-width="14" opacity="0.7"/>
+  <path d="M470 160 C492 360 456 460 486 600" fill="none" stroke="#ffffff" stroke-width="10" opacity="0.5"/>
+
+  <!-- pool + mist -->
+  <rect y="900" width="900" height="300" fill="#8fa89c"/>
+  <ellipse cx="450" cy="912" rx="330" ry="60" fill="#e7f1ec" opacity="0.7"/>
+  <ellipse cx="450" cy="960" rx="420" ry="90" fill="#b9cdc4" opacity="0.35"/>
+
+  <!-- pines -->
+  <g fill="#25302a" opacity="0.9">
+    <path d="M120 1200 L170 940 L220 1200 Z"/>
+    <path d="M700 1200 L740 990 L790 1200 Z"/>
+  </g>
+
+</svg>
