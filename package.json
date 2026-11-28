@@ -1,0 +1,32 @@
+{
+  "name": "motion-doc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plan-driven motion-graphics documentary renderer: any script -> voiced, captioned film in one visual language",
+  "scripts": {
+    "studio": "remotion studio src/index.ts --port 3000",
+    "render": "remotion render src/index.ts Doc out/doc.mp4",
+    "still": "remotion still src/index.ts Beat-b01 out/still.png",
+    "typecheck": "tsc --noEmit",
+    "plan": "python3 scripts/analyze.py",
+    "voice": "python3 scripts/kokoro_tts.py",
+    "align": "python3 scripts/align_whisper.py",
+    "edit": "python3 scripts/edit.py",
+    "build": "./scripts/build.sh"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.0.0",
+    "@fontsource/inter": "^5.0.0",
+    "@fontsource/playfair-display": "^5.0.0",
+    "@fontsource/space-grotesk": "^5.0.0",
+    "@remotion/cli": "^4.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.6.0"
+  }
+}
