@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe6ef"/>
+      <stop offset="55%" stop-color="#dcefe4"/>
+      <stop offset="100%" stop-color="#e9f3d9"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9fbf7a"/>
+      <stop offset="100%" stop-color="#6f8f52"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#f2efe4"/>
+      <stop offset="45%" stop-color="#cfcabc"/>
+      <stop offset="100%" stop-color="#8f8a80"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="1200" fill="url(#sky)"/>
+  <circle cx="980" cy="230" r="86" fill="#ffffff" opacity="0.55"/>
+
+  <!-- distant hills -->
+  <path d="M0 760 C180 690 320 730 460 700 C620 664 760 706 900 680 C1030 656 1120 686 1200 668 L1200 1200 L0 1200 Z" fill="#b7d3a3"/>
+  <path d="M0 860 C220 812 420 856 620 830 C820 804 1000 846 1200 818 L1200 1200 L0 1200 Z" fill="url(#ground)"/>
+
+  <!-- abstract spomenik: three concrete wings on a plinth -->
+  <g transform="translate(600 690)">
+    <path d="M-260 30 C-210 -150 -120 -290 -40 -330 C-90 -190 -120 -60 -120 40 Z" fill="url(#stone)"/>
+    <path d="M260 30 C210 -150 120 -290 40 -330 C90 -190 120 -60 120 40 Z" fill="url(#stone)"/>
+    <path d="M-40 -10 C-40 -170 -10 -280 0 -320 C12 -280 42 -170 42 -10 Z" fill="#e7e2d3"/>
+    <path d="M-260 30 L-120 40 L-120 120 L-260 130 Z" fill="#b8b1a3"/>
+    <path d="M260 30 L120 40 L120 120 L260 130 Z" fill="#b8b1a3"/>
+    <rect x="-260" y="110" width="520" height="60" fill="#a9a294"/>
+  </g>
+
+  <!-- foreground grass -->
+  <path d="M0 980 C240 946 420 986 620 964 C820 942 1020 976 1200 958 L1200 1200 L0 1200 Z" fill="#5d7a44"/>
+  <path d="M300 1200 C360 1080 470 1020 560 1010 C520 1100 500 1160 494 1200 Z" fill="#6f8f52"/>
+
+</svg>
