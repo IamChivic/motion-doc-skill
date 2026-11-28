@@ -1,0 +1,61 @@
+{
+  "name": "nocturne",
+  "canvas": { "width": 1080, "height": 1080, "fps": 24 },
+  "palette": {
+    "desktopDeep": "#050a12",
+    "desktopPanel": "#283e64",
+    "mapMint": "#d7f7e2",
+    "mapMintRoad": "#ffffff",
+    "mapPlum": "#2b0f2e",
+    "mapPlumRoad": "#7c3a6a",
+    "lime": "#7be05a",
+    "cardsGround": "#dcedbc",
+    "paper": "#efeee4",
+    "paperInk": "#14130f",
+    "night": "#0a0b0e",
+    "warm": "#f6e7bd"
+  },
+  "fonts": {
+    "ui": "Inter",
+    "display": "Space Grotesk",
+    "serif": "Playfair Display",
+    "mono": "IBM Plex Mono"
+  },
+  "motion": {
+    "entrance": "spring, damping 14, mass 0.7, stiffness 120, 26 frames",
+    "camera": "eased push 1.02x-1.18x or pull 1.30x-1.02x across the beat",
+    "cuts": "hard cuts only; no cross-dissolve inside a scene",
+    "ringSweep": "characters type on around the circle over 80% of the beat",
+    "finalFade": "last 20% of the closing newspaper beat fades to black"
+  },
+  "pacing": {
+    "beatMinSeconds": 2.5,
+    "beatMaxSeconds": 9.0,
+    "wordsPerSecond": 2.6,
+    "holdOnRingSeconds": 0.7,
+    "holdOnQuoteSeconds": 0.7,
+    "openerMinSeconds": 6.0,
+    "closingTailSeconds": 2.6
+  },
+  "captions": {
+    "font": "Inter",
+    "size": 44,
+    "marginV": 96,
+    "primary": "FFFFFF",
+    "outlineColour": "101010",
+    "outline": 2.4,
+    "uppercase": false,
+    "maxWords": 8,
+    "maxMs": 3400
+  },
+  "audio": {
+    "engine": "kokoro",
+    "sampleRate": 24000,
+    "voice": "af_heart",
+    "speed": 1.0,
+    "gapMs": 320,
+    "loudnessLUFS": -16,
+    "truePeakDb": -1.5,
+    "musicGainDb": -23
+  }
+}
