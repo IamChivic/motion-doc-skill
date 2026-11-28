@@ -1,0 +1,247 @@
+{
+  "version": 1,
+  "meta": {
+    "title": "The Waterline",
+    "fps": 24,
+    "width": 1080,
+    "height": 1080,
+    "style": "nocturne",
+    "script": "examples/sample-script.md"
+  },
+  "voice": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "lang": "a",
+    "speed": 1.0
+  },
+  "beats": [
+    {
+      "id": "b01",
+      "kind": "desktop",
+      "frames": 144,
+      "vo": "The Waterline",
+      "copy": {
+        "typed": {
+          "query": "vilar de rei",
+          "suggestions": [
+            "Vilar de Rei — the drowned village",
+            "Vilar de Rei, 1712 parish map",
+            "Vilar de Rei underwater, 2019",
+            "Vilar de Rei — last entry, March 1965"
+          ]
+        },
+        "search": {
+          "wordmark": "Archive",
+          "placeholder": "Vilar de Rei",
+          "note": "Search the record"
+        },
+        "music": {
+          "title": "The Waterline",
+          "subtitle": "original score · 82 bpm",
+          "tracks": [
+            "The Valley",
+            "Vilar de Rei",
+            "March 1965",
+            "The Waterline"
+          ]
+        },
+        "card": {
+          "title": "Forty metres of water",
+          "subtitle": "The valley, after the dam",
+          "label": "1965"
+        }
+      }
+    },
+    {
+      "id": "b02",
+      "kind": "map",
+      "frames": 216,
+      "vo": "The valley is a lake now. In 1965 the dam closed, and a village that had stood for three hundred years disappeared under forty metres of water.",
+      "copy": {
+        "word": "THE VALLEY",
+        "palette": "plum",
+        "pins": [
+          {
+            "label": "Vilar de Rei"
+          },
+          {
+            "label": "The salt road"
+          },
+          {
+            "label": "The bridge"
+          },
+          {
+            "label": "The chapel"
+          },
+          {
+            "label": "The dam"
+          }
+        ],
+        "recent": {
+          "title": "Vilar de Rei",
+          "sub": "1712 · parish map"
+        }
+      }
+    },
+    {
+      "id": "b03",
+      "kind": "cards",
+      "frames": 216,
+      "vo": "For most of its life the place was called Vilar de Rei. It sits on the old salt road, halfway between the coast and the mountains, and it appears on a map drawn in 1712 as nothing more than a bridge and a chapel.",
+      "copy": {
+        "kicker": "THE RECORD",
+        "title": "Vilar de Rei",
+        "native": "Vila de Rei do Sal",
+        "sub": "Parish register · 1712",
+        "body": "For most of its life the place was called Vilar de Rei. It sits on the old salt road, halfway between the coast and the mountains, and it appears on a map drawn in 1712 as nothing more than a bridge and a chapel.",
+        "cta": "Not a ruin",
+        "issue": "SOURCE 01"
+      }
+    },
+    {
+      "id": "b04",
+      "kind": "cards",
+      "frames": 195,
+      "vo": "A survey from 1958 counted sixty-one houses, two mills, and a church with a painted ceiling that nobody photographed properly.",
+      "copy": {
+        "kicker": "THE SURVEY",
+        "title": "Sixty-one houses",
+        "sub": "Survey of 1958",
+        "body": "A survey from 1958 counted sixty-one houses, two mills, and a church with a painted ceiling that nobody photographed properly.",
+        "cta": "Counted",
+        "issue": "SOURCE 02"
+      }
+    },
+    {
+      "id": "b05",
+      "kind": "quote",
+      "frames": 109,
+      "vo": "We were told the water would only reach the orchards.",
+      "copy": {
+        "lines": [
+          "We were told the water",
+          "would only reach",
+          "the orchards."
+        ],
+        "attribution": "The last resident · 1964",
+        "progress": true
+      }
+    },
+    {
+      "id": "b06",
+      "kind": "map",
+      "frames": 216,
+      "vo": "The reservoir was built for a city ninety kilometres away. The engineers called it progress; the parish register calls it \"a place of stone and water\", and the last entry is dated the fourth of March.",
+      "copy": {
+        "word": "MARCH 1965",
+        "palette": "plum",
+        "pins": [
+          {
+            "label": "March 4"
+          },
+          {
+            "label": "Forty metres"
+          },
+          {
+            "label": "The dam"
+          }
+        ],
+        "recent": {
+          "title": "The last entry",
+          "sub": "Parish register"
+        }
+      }
+    },
+    {
+      "id": "b07",
+      "kind": "quote",
+      "frames": 164,
+      "vo": "What remains is a bell tower that shows above the surface when the summer is dry.",
+      "copy": {
+        "lines": [
+          "What remains is a bell tower",
+          "that shows above the surface",
+          "when the summer is dry."
+        ],
+        "attribution": "Field note",
+        "progress": true
+      }
+    },
+    {
+      "id": "b08",
+      "kind": "quote",
+      "frames": 211,
+      "vo": "The dam holds 120 million cubic metres. The tower appears roughly once every seven years. The painted ceiling was never recovered.",
+      "copy": {
+        "lines": [
+          "The dam holds 120 million cubic metres.",
+          "The tower appears roughly once every seven years.",
+          "The painted ceiling was never recovered."
+        ],
+        "attribution": "Survey of 1958",
+        "progress": true
+      }
+    },
+    {
+      "id": "b09",
+      "kind": "ring",
+      "frames": 216,
+      "vo": "People still drive out to see it. They stand on the shore with their phones, waiting for the water to give something back.",
+      "copy": {
+        "text": "THE TOWER SHOWS",
+        "place": "Vilar de Rei",
+        "palette": "mint"
+      }
+    },
+    {
+      "id": "b10",
+      "kind": "zoom",
+      "frames": 137,
+      "vo": "Some places are not lost. They are simply waiting at a different depth.",
+      "copy": {
+        "text": "ONCE EVERY SEVEN YEARS",
+        "caption": "The bell tower, Vilar de Rei",
+        "palette": "chartreuse",
+        "photo": "monument"
+      }
+    },
+    {
+      "id": "b11",
+      "kind": "montage",
+      "frames": 216,
+      "vo": "The village is still on the maps. You can find the bridge, the chapel, the road that leads nowhere, and the name in small grey type at the bottom of the lake.",
+      "copy": {
+        "ring": "SOMEWHERE BELOW",
+        "quote": [
+          "The village is still on the maps.",
+          "The bridge, the chapel, the road",
+          "that leads nowhere, and the name",
+          "in small grey type at the bottom of the lake."
+        ],
+        "attribution": "The Waterline",
+        "parts": [
+          "ring",
+          "quote",
+          "paper"
+        ],
+        "paper": {
+          "masthead": "THE WATERLINE",
+          "volume": "VOL. 01 NO. 01",
+          "date": "MORNING EDITION",
+          "kicker": "THE LAST PAGE",
+          "headline": "STILL ON THE MAPS",
+          "deck": "A valley was flooded to make a city drink. Sixty years later, the map has not caught up.",
+          "byline": "A MOTION DOCUMENT · ILLUSTRATED FROM THE ARCHIVE",
+          "issue": "ISSUE 01",
+          "columns": [
+            "The village is still on the maps. You can find the bridge, the chapel, the road that leads nowhere, and the name in small grey type at the bottom of the lake.",
+            "The dam holds 120 million cubic metres. The tower appears roughly once every seven years, when the summer is dry enough to give the valley back.",
+            "Some places are not lost. They are simply waiting at a different depth, with the light still on in the rooms above them."
+          ],
+          "caption": "The bell tower, above the waterline: once every seven years.",
+          "credit": "THE DOCUMENTARY EDITION"
+        }
+      }
+    }
+  ]
+}
